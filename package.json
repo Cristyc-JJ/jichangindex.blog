@@ -14,6 +14,7 @@
     "build": "npm run check && npm run build:client && npm run build:server && npm run prerender && npm run build:search",
     "audit": "node scripts/audit-seo.mjs",
     "audit:seo": "node scripts/audit-seo.mjs",
+    "indexnow": "node scripts/submit-indexnow.mjs",
     "preview": "vite preview --port 4173"
   },
   "dependencies": {
