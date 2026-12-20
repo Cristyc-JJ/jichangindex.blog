@@ -1,0 +1,110 @@
+@media (max-width: 1200px) {
+  .article-layout {
+    grid-template-columns: minmax(0, 1fr) 260px;
+  }
+  .article-rail--left {
+    display: none;
+  }
+  .desktop-nav__link {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .hero-archive__grid,
+  .dir-split,
+  .spotlight-editorial,
+  .knowledge-updates-grid,
+  .dossier-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .dir-split__aside,
+  .dossier-side {
+    position: static;
+  }
+  .topology-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .brand-row {
+    grid-template-columns: 1fr auto;
+    gap: 10px 14px;
+  }
+  .brand-row__summary,
+  .brand-row__meta {
+    grid-column: 1 / -1;
+  }
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .article-layout {
+    grid-template-columns: 1fr;
+  }
+  .article-rail {
+    position: static;
+  }
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .hero-archive {
+    padding-top: 32px;
+    padding-bottom: 36px;
+  }
+  .spotlight-editorial {
+    padding: 22px;
+  }
+  .spotlight-editorial::before {
+    left: 22px;
+    right: 22px;
+  }
+  .dossier-hero,
+  .dossier-section,
+  .article-body {
+    padding: 20px 18px;
+  }
+  .grid-2,
+  .grid-3,
+  .software-grid,
+  .kv-grid,
+  .dir-controls {
+    grid-template-columns: 1fr;
+  }
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .hero-search__kbd {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .topology-list,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .brand-row {
+    padding: 14px 16px;
+  }
+  .brand-mark__en {
+    display: none;
+  }
+}

@@ -1,0 +1,89 @@
+/* JICHANG INDEX V3.1 — Clean Minimal Editorial Design Tokens */
+:root {
+  --bg-canvas: #F7F7F5;
+  --bg-surface: #FFFFFF;
+  --bg-surface-alt: #EFF1F4;
+  --bg-elevated: #FFFFFF;
+
+  --text-primary: #242830;
+  --text-secondary: #565D68;
+  --text-muted: #777E89;
+  --text-inverse: #FFFFFF;
+
+  --brand-primary: #4168D9;
+  --brand-primary-hover: #3558BF;
+  --brand-primary-soft: rgba(65, 104, 217, 0.08);
+  --brand-accent: #C7A66A;
+  --brand-accent-soft: rgba(199, 166, 106, 0.11);
+
+  --border-subtle: rgba(36, 40, 48, 0.06);
+  --border-strong: rgba(36, 40, 48, 0.11);
+
+  --status-success-bg: #ECF6F0;
+  --status-success-fg: #1F6A40;
+  --status-success-bd: transparent;
+
+  --status-warning-bg: #FBF4E6;
+  --status-warning-fg: #8B5C12;
+  --status-warning-bd: transparent;
+
+  --status-error-bg: #FCEEEF;
+  --status-error-fg: #9B2C2C;
+  --status-error-bd: transparent;
+
+  --status-neutral-bg: #EFF1F4;
+  --status-neutral-fg: #626975;
+  --status-neutral-bd: transparent;
+
+  /* Whisper-soft ambient elevation */
+  --shadow-xs: 0 1px 2px rgba(36, 40, 48, 0.025);
+  --shadow-sm: 0 4px 18px rgba(36, 40, 48, 0.035), 0 1px 3px rgba(36, 40, 48, 0.02);
+  --shadow-md: 0 12px 32px rgba(36, 40, 48, 0.06), 0 2px 6px rgba(36, 40, 48, 0.025);
+  --shadow-lg: 0 20px 48px rgba(36, 40, 48, 0.085);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  --container-max: 1380px;
+  --header-height: 68px;
+  --article-max: 880px;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #13161C;
+  --bg-surface: #1B1F27;
+  --bg-surface-alt: #232833;
+  --bg-elevated: #222732;
+
+  --text-primary: #F1F3F7;
+  --text-secondary: #B7BFC9;
+  --text-muted: #8E96A4;
+  --text-inverse: #13161C;
+
+  --brand-primary: #6D8FF0;
+  --brand-primary-hover: #86A2F5;
+  --brand-primary-soft: rgba(109, 143, 240, 0.14);
+  --brand-accent: #D7BA83;
+  --brand-accent-soft: rgba(215, 186, 131, 0.14);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.12);
+
+  --status-success-bg: rgba(31, 106, 64, 0.25);
+  --status-success-fg: #82D5A5;
+  --status-warning-bg: rgba(139, 92, 18, 0.26);
+  --status-warning-fg: #F1CB87;
+  --status-neutral-bg: #252A36;
+  --status-neutral-fg: #B7BFC9;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.26);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.36);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.45);
+}
