@@ -5,6 +5,7 @@ import { BRANDS, CLIENT_KEYS, getBrandBySlug, getCompletenessScore } from '../da
 import { LINE_DOCS } from '../data/lines';
 import { ARTICLES } from '../data/articles';
 import { BrandLogo } from '../components/BrandLogo';
+import { RegisterLink } from '../components/RegisterLink';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SponsoredBadge, StatusBadge } from '../components/StatusBadge';
 
@@ -65,14 +66,12 @@ export const BrandDetailPage: React.FC = () => {
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, minWidth: 180 }}>
-            <a
-              href={brand.registerUrl}
-              target="_blank"
-              rel={brand.isSponsored ? 'nofollow sponsored noopener noreferrer' : 'nofollow noopener noreferrer'}
+            <RegisterLink
+              brand={brand}
               className={brand.isSponsored ? 'btn btn--primary' : 'btn btn--dark'}
             >
               官方注册入口 <ExternalLink size={15} />
-            </a>
+            </RegisterLink>
             <Link to={`/plans/${brand.slug}/`} className="btn btn--ghost btn--sm">
               查看独立套餐页
             </Link>

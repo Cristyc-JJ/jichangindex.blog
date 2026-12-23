@@ -6,6 +6,7 @@ import { getFeaturedBrand } from '../data/brands';
 import { LINE_DOCS } from '../data/lines';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { BrandLogo } from '../components/BrandLogo';
+import { RegisterLink } from '../components/RegisterLink';
 
 export const GuideDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -193,15 +194,13 @@ export const GuideDetailPage: React.FC = () => {
             </div>
             <div style={{ display: 'flex', gap: 8, paddingTop: 2, flexWrap: 'wrap' }}>
               <Link to={`/brands/${featured.slug}/`} className="tag-chip">完整档案</Link>
-              <a
-                href={featured.registerUrl}
-                target="_blank"
-                rel="nofollow sponsored noopener noreferrer"
+              <RegisterLink
+                brand={featured}
                 className="tag-chip"
                 style={{ color: 'var(--brand-primary)', fontWeight: 600 }}
               >
                 官方入口 <ExternalLink size={11} style={{ marginLeft: 3 }} />
-              </a>
+              </RegisterLink>
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, paddingTop: 6 }}>
               <Link to="/plans/" className="tag-chip">套餐数据库</Link>

@@ -35,7 +35,12 @@ export const BRANDS: BrandRecord[] = [
     description:
       '边缘节点（EdgeNova）是机场图鉴（jichangindex.blog）唯一重点推荐及商业推广合作的机场品牌。目前已完整录入 5 项核心方案：限时体验月付（¥15/月）、年付优惠套餐（45GB/月，用券折算约 ¥5.9/月，明确注明非实际月付价格）、120GB/月标准版（¥22/月，优惠码折算价待官方结算页核实）、200GB 不限时流量包（¥168）以及 450GB 不限时流量包（¥299）。根据第三方公开参考资料（jichangssr.vip），其定位全线 IPLC 专线架构，标注 200+ 节点、全节点 1x 倍率且不限同时在线设备数。所有优惠券条件、有效期及最终付款金额以官方注册入口结算页为准。',
     officialSite: PENDING,
-    registerUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrl: 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrls: [
+      'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    ],
     isFeatured: true,
     isSponsored: true,
     sponsorshipDisclosure:
@@ -169,10 +174,10 @@ export const BRANDS: BrandRecord[] = [
     sources: [
       {
         title: '边缘节点（EdgeNova）官方推广注册入口',
-        url: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+        url: 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
         sourceType: '推广入口（仅作注册跳转）',
         checkedAt: TODAY,
-        note: '用于新用户注册与线路检测跳转。',
+        note: '用于新用户注册与线路检测跳转，点击时随机分流至 vip01 / vip02 / vip03.edgenovaaff.cc。',
       },
       {
         title: '用户提供核心套餐资料',

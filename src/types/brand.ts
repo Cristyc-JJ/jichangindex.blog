@@ -92,6 +92,8 @@ export interface BrandRecord {
   description: string;
   officialSite: string;
   registerUrl: string;
+  /** Optional pool of rotating registration URLs; picks one at random on user interaction */
+  registerUrls?: string[];
   isFeatured: boolean;
   isSponsored: boolean;
   sponsorshipDisclosure?: string;

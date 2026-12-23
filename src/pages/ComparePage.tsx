@@ -4,6 +4,7 @@ import { ExternalLink } from 'lucide-react';
 import { BRANDS, LINE_TYPE_LABELS, getCompletenessScore } from '../data/brands';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { BrandLogo } from '../components/BrandLogo';
+import { RegisterLink } from '../components/RegisterLink';
 import { StatusBadge } from '../components/StatusBadge';
 
 export const ComparePage: React.FC = () => {
@@ -130,9 +131,9 @@ export const ComparePage: React.FC = () => {
                 <td key={i}>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8, alignItems: 'flex-start' }}>
                     <Link to={`/brands/${b.slug}/`} className="btn btn--ghost btn--sm">查看档案</Link>
-                    <a href={b.registerUrl} target="_blank" rel={b.isSponsored ? 'nofollow sponsored noopener noreferrer' : 'nofollow noopener noreferrer'} className="prose-link" style={{ fontSize: 12.5, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                    <RegisterLink brand={b} className="prose-link" style={{ fontSize: 12.5, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                       注册入口 <ExternalLink size={12} />
-                    </a>
+                    </RegisterLink>
                   </div>
                 </td>
               ))}

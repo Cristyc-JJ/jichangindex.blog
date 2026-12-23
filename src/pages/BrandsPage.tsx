@@ -10,6 +10,7 @@ import {
 } from '../data/brands';
 import type { LineTypeKey } from '../types/brand';
 import { BrandLogo } from '../components/BrandLogo';
+import { RegisterLink } from '../components/RegisterLink';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SponsoredBadge, StatusBadge } from '../components/StatusBadge';
 
@@ -83,9 +84,9 @@ export const BrandsPage: React.FC = () => {
             <strong>限时体验月付：</strong>¥15/月（新用户体验入口）
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, paddingTop: 4 }}>
-            <a href={featured.registerUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" className="btn btn--primary btn--sm">
+            <RegisterLink brand={featured} className="btn btn--primary btn--sm">
               官方注册入口 <ExternalLink size={14} />
-            </a>
+            </RegisterLink>
             <Link to={`/brands/${featured.slug}/`} className="btn btn--ghost btn--sm">
               查看完整档案 <ArrowRight size={14} />
             </Link>

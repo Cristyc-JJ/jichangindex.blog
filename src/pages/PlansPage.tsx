@@ -4,6 +4,7 @@ import { ExternalLink } from 'lucide-react';
 import { BRANDS, getAllPlans, getBrandBySlug } from '../data/brands';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { BrandLogo } from '../components/BrandLogo';
+import { RegisterLink } from '../components/RegisterLink';
 import { SponsoredBadge, StatusBadge } from '../components/StatusBadge';
 
 export const PlansPage: React.FC = () => {
@@ -64,9 +65,9 @@ export const PlansPage: React.FC = () => {
           </div>
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
             <Link to={`/brands/${singleBrand.slug}/`} className="btn btn--ghost btn--sm">品牌完整档案</Link>
-            <a href={singleBrand.registerUrl} target="_blank" rel={singleBrand.isSponsored ? 'nofollow sponsored noopener noreferrer' : 'nofollow noopener noreferrer'} className="btn btn--primary btn--sm">
+            <RegisterLink brand={singleBrand} className="btn btn--primary btn--sm">
               官方注册入口 <ExternalLink size={14} />
-            </a>
+            </RegisterLink>
           </div>
         </div>
       )}

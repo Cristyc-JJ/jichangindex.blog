@@ -14,6 +14,7 @@ import { AI_TOOLS } from '../data/aiTools';
 import { ARTICLES } from '../data/articles';
 import { SITE_CONFIG } from '../data/site';
 import { BrandLogo } from '../components/BrandLogo';
+import { RegisterLink } from '../components/RegisterLink';
 import { SponsoredBadge, StatusBadge } from '../components/StatusBadge';
 
 export const HomePage: React.FC = () => {
@@ -330,15 +331,13 @@ export const HomePage: React.FC = () => {
                 {featured.sponsorshipDisclosure}
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-                <a
-                  href={featured.registerUrl}
-                  target="_blank"
-                  rel="nofollow sponsored noopener noreferrer"
+                <RegisterLink
+                  brand={featured}
                   className="btn btn--primary"
                 >
                   官方注册入口
                   <ExternalLink size={15} />
-                </a>
+                </RegisterLink>
                 <Link to="/brands/edgenova/" className="btn btn--ghost">
                   查看完整品牌档案
                   <ArrowRight size={15} />
