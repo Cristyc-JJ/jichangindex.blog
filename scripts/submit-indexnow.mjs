@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const KEY = 'd339748926c8430da2264f0abde23f6b';
+const KEY = '26da798ade764386ae3805c48854e212';
 const HOST = 'jichangindex.blog';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const SITEMAP_PATH = path.join(process.cwd(), 'dist', 'sitemap.xml');
